@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minidiamonddev.github.io/sitemap.xml
