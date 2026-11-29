@@ -1,0 +1,67 @@
+{
+ "_help": "Edit this file to post announcements. 'banner' is the top welcome bar (set to \"\" to hide it). Put newest news first. tag must be a channel name: MiniDiamond or Factora Explains. thumb: diamond | factora-banner | factora-avatar. Links must start with https://",
+ "banner": "Welcome to MiniDiamond · click anywhere to start the sound",
+ "news": [
+  {
+   "tag": "MiniDiamond",
+   "date": "Nov 28, 2026",
+   "title": "MiniDiamond Official Social Media",
+   "body": "The official YouTube and TikTok channels are live. Developer content and AI experiments, all in one place.",
+   "thumb": "diamond",
+   "btns": [
+    [
+     "Visit YouTube",
+     "https://www.youtube.com/@MiniDiamond1",
+     "YouTube"
+    ],
+    [
+     "Visit TikTok",
+     "https://www.tiktok.com/@minidiamond1_",
+     "TikTok"
+    ]
+   ]
+  },
+  {
+   "tag": "MiniDiamond",
+   "date": "Nov 28, 2026",
+   "title": "New videos every Sunday and Thursday",
+   "body": "AI models put to the test to see which ones build the best games: experiments, failures and code battles.",
+   "thumb": "diamond",
+   "btns": [
+    [
+     "Watch on YouTube",
+     "https://www.youtube.com/@MiniDiamond1",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "tag": "Factora Explains",
+   "date": "Nov 28, 2026",
+   "title": "Welcome to factora explains",
+   "body": "See how the world works through 3D simulations, visual explanations and educational videos on technology, science and interesting facts.",
+   "thumb": "factora-banner",
+   "btns": [
+    [
+     "Watch on YouTube",
+     "https://www.youtube.com/@factoraexplains101",
+     "Factora Explains"
+    ]
+   ]
+  },
+  {
+   "tag": "Factora Explains",
+   "date": "Nov 28, 2026",
+   "title": "Where to find factora explains",
+   "body": "Every upload lives on YouTube at @factoraexplains101. Follow the channel so new videos find you.",
+   "thumb": "factora-avatar",
+   "btns": [
+    [
+     "Open the channel",
+     "https://www.youtube.com/@factoraexplains101",
+     "Factora Explains"
+    ]
+   ]
+  }
+ ]
+}

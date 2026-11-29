@@ -210,8 +210,8 @@ POPS.push({n:'CashApp',k:'cashapp',pos:'br s2',c:'#3ddc84',g:'rgba(61,220,132,.3
 var pops={};
 POPS.forEach(d=>{const el=document.createElement('div');el.className='popup '+d.pos;el.style.cssText=`--c:${d.c};--g:${d.g}`;
  el.innerHTML=`<div class="ico"><svg viewBox="0 0 48 48">${d.svg}</svg></div><small>${d.s||'find me for'}</small><b>${d.t}</b>`;document.body.appendChild(el);pops[d.n]=el;
- /* optional: drop official logo files in logos/<name>.svg and they replace these badges automatically */
- const im=new Image();im.onload=()=>{el.querySelector('.ico').replaceChildren(im);};im.src='logos/'+d.k+'.svg';});
+ /* optional: official logo files live in assets/logos/<name>.svg and they replace these badges automatically */
+ const im=new Image();im.onload=()=>{el.querySelector('.ico').replaceChildren(im);};im.src='assets/logos/'+d.k+'.svg';});
 function popShow(n){const el=pops[n];if(!el||el.classList.contains('in'))return;el.classList.remove('out');el.classList.add('in');sfx('pop');}
 function popHide(n){const el=pops[n];if(!el||!el.classList.contains('in'))return;el.classList.remove('in');el.classList.add('out');sfx('unpop');
  el.addEventListener('animationend',()=>el.classList.remove('out'),{once:true});}
